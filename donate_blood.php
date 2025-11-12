@@ -103,7 +103,7 @@ if (isset($_SESSION['error_message'])) {
           </div>
           <div class="form-group">
             <label>Address <span class="text-danger">*</span></label>
-            <textarea name="address" class="form-control" rows="3" required></textarea>
+            <textarea name="address" claass="form-control" rows="3" required></textarea>
           </div>
           <div class="text-right">
             <input type="submit" name="submit" class="btn btn-primary px-4" value="Submit">
